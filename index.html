@@ -1,337 +1,531 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hari Mantovam | Contabilidade Estratégica para Médicos & Clínicas</title>
-  
-  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HM Gestão | Gestão Financeira e BPO para Clínicas</title>
+  <meta name="description" content="Sua clínica fatura bem, mas não sobra dinheiro? Organizo o financeiro da sua clínica para você saber quanto realmente lucra.">
+  <meta name="theme-color" content="#282D3B">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HM Gestão | Gestão Financeira e BPO para Clínicas">
+  <meta property="og:description" content="Organizo o financeiro da sua clínica para você saber quanto realmente lucra.">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23282D3B'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial,sans-serif' font-weight='800' fill='%23E3C072' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  
-  <!-- Ícones do Lucide -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://unpkg.com/lucide@latest"></script>
-
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <!-- NAVBAR EDITORIAL (REORDENADA) -->
   <nav class="navbar">
     <div class="nav-container">
-      <a href="#" class="nav-logo">HARI MANTOVAM</a>
-      <ul class="nav-links">
+      <a href="#inicio" class="nav-logo" aria-label="HM Gestão — início">
+        <img class="brand-mark" src="img/icon.png" alt="" width="56" height="56">
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio" class="active">Início</a></li>
         <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#reforma-tributaria">Reforma Tributária</a></li>
-        <li><a href="#beneficios">Benefícios</a></li>
         <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#para-quem">Perfil</a></li>
-        <li><a href="#jornada">Trajetória</a></li>
+        <li><a href="#faq">Dúvidas</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
+      <div class="nav-actions">
+        <a href="https://wa.me/5544999709549" target="_blank" rel="noopener noreferrer" class="btn btn-yellow">Falar no WhatsApp</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
     </div>
   </nav>
 
-  <!-- HERO BANNER (FOCO NA PROMESSA DA REFORMA TRIBUTÁRIA) -->
-  <header class="hero-banner" id="sobre">
-    <div class="hero-bg-container">
-      <div class="hero-overlay"></div>
-    </div>
-    
-    <div class="hero-landing-container">
-      <!-- Coluna Esquerda: Mensagem e Conversão -->
-      <div class="hero-banner-content">
-        <span class="badge-tag">
-          <i data-lucide="shield-alert"></i> Inteligência Tributária Médica
-        </span>
-        <h1 class="hero-title">Sua clínica vai pagar mais impostos com a Reforma Tributária? Descubra antes que seja tarde</h1>
-        <p class="hero-subtitle">
-          Uma adequação preventiva e personalizada para garantir o aproveitamento total dos <strong>descontos fiscais de 60% do IVA Saúde</strong>, otimizar o Fator R e evitar custos desnecessários na transição do novo sistema.
-        </p>
-        
-        <div class="hero-actions">
-          <a href="simulador.html" target="_blank" class="btn btn-primary btn-lg">
-            Simulador de Impostos <i data-lucide="calculator"></i>
-          </a>
-          <a href="https://wa.me/5544999709549?text=Ol%C3%A1%2C%20Hari!%20Gostaria%20de%20agendar%20uma%20consultoria%20sobre%20a%20Reforma%20Tribut%C3%A1ria." target="_blank" class="btn btn-whatsapp btn-lg">
-            <i data-lucide="message-square"></i> Agendar Consultoria
-          </a>
+  <main>
+    <section id="inicio" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="badge-pill-yellow">Gestão financeira e BPO financeiro</span>
+          <h1 class="hero-title">Não é só terceirizar o financeiro da sua clínica. <br><span style="color: #E3C072;">É estruturá-lo do zero e operá-lo todo mês, com processos, controle e números reais.</span></h1>
+          <p class="hero-description">Muito mais do que organização: estruturo o financeiro da sua clínica, automatizo processos e explico o que os números dizem.</p>
+          <div class="hero-buttons">
+            <a href="#contato" class="btn btn-navy btn-cta-pulse">AGENDAR DIAGNÓSTICO GRATUITO AGORA <i data-lucide="arrow-right"></i></a>
+            <a href="#como-funciona" class="btn btn-outline">Como funciona</a>
+          </div>
         </div>
-
-        <!-- Métricas Rápidas -->
-        <div class="hero-stats">
-          <div class="stat-item">
-            <span class="stat-number">60%</span>
-            <span class="stat-label">Desconto Legal no IVA</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-number">100%</span>
-            <span class="stat-label">Conformidade Fiscal</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-number">+5 Anos</span>
-            <span class="stat-label">Perícia & Auditoria</span>
-          </div>
+        <div class="hero-image-wrapper">
+          <svg class="org-anim" id="org-anim" viewBox="0 0 600 320" role="img"
+               aria-label="Barras que se alinham e se ajustam, simbolizando a organização financeira"></svg>
         </div>
       </div>
+      <div class="container">
+        <div class="trust-bar">
+          <div class="trust-item"><i data-lucide="list-checks"></i><span><strong>Financeiro organizado</strong>Contas, caixa e convênios em rotina</span></div>
+          <div class="trust-item"><i data-lucide="chart-pie"></i><span><strong>Lucro real visível</strong>Relatórios por especialidade e por médico</span></div>
+          <div class="trust-item"><i data-lucide="heart-pulse"></i><span><strong>Feito para a saúde</strong>Processos pensados para clínicas e consultórios</span></div>
+        </div>
+      </div>
+    </section>
 
-      <!-- Coluna Direita: Foto da Profissional (Sem Moldura) -->
-      <div class="hero-media-wrapper">
-        <div class="hero-portrait-card">
-          <img src="img/perfil.jfif" alt="Hari Mantovam - Contabilidade Médica" class="hero-portrait-img" />
-          <div class="hero-badge-floating">
-            <i data-lucide="shield-check"></i>
-            <div>
-              <strong>Rigor Pericial & Tributário</strong>
-              <span>Adequação estratégica para Médicos e Clínicas</span>
+    <section class="expertise-marquee" aria-labelledby="expertise-title">
+      <div class="marquee-viewport" tabindex="0" aria-label="Ferramentas e competências de BPO financeiro">
+        <div class="marquee-track">
+          <ul class="marquee-group">
+            <li class="marquee-item"><span class="marquee-mark" aria-hidden="true"></span>Conta Azul</li>
+            <li class="marquee-item"><span class="marquee-mark" aria-hidden="true"></span>Domínio Sistemas</li>
+            <li class="marquee-item"><span class="marquee-mark" aria-hidden="true"></span>Auditoria financeira</li>
+            <li class="marquee-item"><span class="marquee-mark" aria-hidden="true"></span>Conciliação bancária</li>
+            <li class="marquee-item"><span class="marquee-mark" aria-hidden="true"></span>Contas a pagar e receber</li>
+            <li class="marquee-item"><span class="marquee-mark" aria-hidden="true"></span>Fluxo de caixa</li>
+            <li class="marquee-item"><span class="marquee-mark" aria-hidden="true"></span>DRE gerencial</li>
+            <li class="marquee-item"><span class="marquee-mark" aria-hidden="true"></span>Gestão de convênios</li>
+          </ul>
+          <ul class="marquee-group" aria-hidden="true">
+            <li class="marquee-item"><span class="marquee-mark"></span>Conta Azul</li>
+            <li class="marquee-item"><span class="marquee-mark"></span>Domínio Sistemas</li>
+            <li class="marquee-item"><span class="marquee-mark"></span>Auditoria financeira</li>
+            <li class="marquee-item"><span class="marquee-mark"></span>Conciliação bancária</li>
+            <li class="marquee-item"><span class="marquee-mark"></span>Contas a pagar e receber</li>
+            <li class="marquee-item"><span class="marquee-mark"></span>Fluxo de caixa</li>
+            <li class="marquee-item"><span class="marquee-mark"></span>DRE gerencial</li>
+            <li class="marquee-item"><span class="marquee-mark"></span>Gestão de convênios</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="desafios" class="section-block container">
+      <div class="section-heading">
+        <span class="badge-pill-yellow">Pontos de atenção</span>
+        <h2 class="page-title">Quatro sinais de que o financeiro precisa de atenção</h2>
+      </div>
+      <div class="grid-cards challenge-grid">
+        <article class="card">
+          <div class="card-icon-wrapper"><i data-lucide="arrow-left-right"></i></div>
+          <h3>Contas misturadas</h3>
+          <p>Despesas pessoais e da clínica passam pela mesma conta, e fica difícil saber o que é de quem.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon-wrapper"><i data-lucide="circle-help"></i></div>
+          <h3>Lucro real desconhecido</h3>
+          <p>O faturamento parece bom, mas não há números por especialidade ou por médico para mostrar a margem.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon-wrapper"><i data-lucide="file-warning"></i></div>
+          <h3>Glosas e convênios sem controle</h3>
+          <p>Valores a receber se perdem e glosas não são registradas, o que atrapalha a cobrança e o planejamento.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon-wrapper"><i data-lucide="hand-coins"></i></div>
+          <h3>Repasse sem método</h3>
+          <p>Honorários divididos entre médicos e sócios sem critério geram desconfiança e retrabalho todo mês.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="servicos" class="section-block services-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="badge-pill-yellow">Serviços</span>
+          <h2 class="page-title">Gestão financeira completa, da rotina ao relatório</h2>
+          <p class="services-intro">Cuidamos da rotina financeira para você ter clareza dos números e mais segurança para decidir.</p>
+        </div>
+        <div class="grid-cards service-grid">
+          <article class="card">
+            <div class="card-icon-wrapper"><i data-lucide="calendar-check"></i></div>
+            <h3>Contas a pagar e a receber</h3>
+            <p>Rotina organizada de pagamentos, cobranças e prazos, sem contas esquecidas.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon-wrapper"><i data-lucide="landmark"></i></div>
+            <h3>Conciliação bancária e fluxo de caixa</h3>
+            <p>Extratos conferidos e um fluxo de caixa que mostra o que entra, o que sai e quando.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon-wrapper"><i data-lucide="file-check-2"></i></div>
+            <h3>Controle de convênios e glosas</h3>
+            <p>Acompanhamento de cada convênio, com registro de glosas e recursos enviados.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon-wrapper"><i data-lucide="users-round"></i></div>
+            <h3>Repasse de honorários entre médicos e sócios</h3>
+            <p>Regras claras de divisão, cálculo transparente e relatório para cada profissional.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon-wrapper"><i data-lucide="chart-no-axes-column-increasing"></i></div>
+            <h3>Relatórios gerenciais</h3>
+            <p>DRE por especialidade ou por médico, para decidir com base em números.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon-wrapper"><i data-lucide="clipboard-list"></i></div>
+            <h3>Precificação de consultas e procedimentos</h3>
+            <p>Cálculo do custo real de cada atendimento, para definir valores com segurança.</p>
+          </article>
+        </div>
+        <div class="services-process-link">
+          <p>Quer entender como esses serviços se conectam no dia a dia?</p>
+          <a class="btn btn-yellow" href="#como-funciona">Entenda como funciona <i data-lucide="arrow-down"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="section-block process-section">
+      <div class="process-inner">
+        <div class="section-heading process-heading">
+          <span class="badge-pill-yellow">Como funciona</span>
+          <h2 class="page-title">Três etapas para estruturar o financeiro da sua clínica</h2>
+          <p>Você acompanha cada passo: do diagnóstico inicial à rotina estruturada e aos resultados mensais.</p>
+        </div>
+
+        <ol class="linha-tempo" id="linha-tempo">
+          <li class="passo">
+            <span class="no" aria-hidden="true">1</span>
+            <div class="passo-copy">
+              <h3>Diagnóstico gratuito</h3>
+              <p>Uma conversa para entender como o financeiro funciona hoje e onde estão os maiores pontos de atenção.</p>
             </div>
+            <div class="anim-card">
+              <svg class="anim" viewBox="0 0 360 220" role="img" aria-label="Uma lupa percorre documentos e destaca pontos de atenção">
+                <g class="doc" transform="translate(30 28) rotate(-8)"><rect width="56" height="40" rx="4"/><line x1="10" y1="14" x2="40" y2="14"/><line x1="10" y1="26" x2="30" y2="26"/></g>
+                <g class="doc alvo" style="--d:1.2s" transform="translate(130 20) rotate(6)"><rect width="56" height="40" rx="4"/><line x1="10" y1="14" x2="40" y2="14"/><line x1="10" y1="26" x2="30" y2="26"/><g class="alerta"><circle cx="56" cy="0" r="8"/><text x="56" y="3.5">!</text></g></g>
+                <g class="doc" transform="translate(240 34) rotate(-5)"><rect width="56" height="40" rx="4"/><line x1="10" y1="14" x2="40" y2="14"/><line x1="10" y1="26" x2="30" y2="26"/></g>
+                <g class="doc" transform="translate(40 122) rotate(5)"><rect width="56" height="40" rx="4"/><line x1="10" y1="14" x2="40" y2="14"/><line x1="10" y1="26" x2="30" y2="26"/></g>
+                <g class="doc alvo" style="--d:2.7s" transform="translate(160 124) rotate(-7)"><rect width="56" height="40" rx="4"/><line x1="10" y1="14" x2="40" y2="14"/><line x1="10" y1="26" x2="30" y2="26"/><g class="alerta"><circle cx="56" cy="0" r="8"/><text x="56" y="3.5">!</text></g></g>
+                <g class="doc alvo" style="--d:4s" transform="translate(262 118) rotate(8)"><rect width="56" height="40" rx="4"/><line x1="10" y1="14" x2="40" y2="14"/><line x1="10" y1="26" x2="30" y2="26"/><g class="alerta"><circle cx="56" cy="0" r="8"/><text x="56" y="3.5">!</text></g></g>
+                <g class="lupa"><circle r="18"/><line x1="13" y1="13" x2="30" y2="30"/></g>
+              </svg>
+            </div>
+          </li>
+
+          <li class="passo">
+            <span class="no" aria-hidden="true">2</span>
+            <div class="passo-copy">
+              <h3>Estruturação</h3>
+              <p>Separamos contas, desenhamos o fluxo de caixa e definimos os processos e as rotinas que a clínica vai seguir.</p>
+            </div>
+            <div class="anim-card">
+              <svg class="anim" viewBox="0 0 360 220" role="img" aria-label="Barras soltas se alinham e se conectam em um fluxo organizado">
+                <line class="base" x1="20" y1="190" x2="340" y2="190"/>
+                <rect class="b" style="--i:0;--dx:-20px;--dy:-35px;--r:-25deg" x="33" y="150" width="34" height="40" rx="2"/>
+                <rect class="b" style="--i:1;--dx:15px;--dy:-45px;--r:18deg" x="85" y="130" width="34" height="60" rx="2"/>
+                <rect class="b" style="--i:2;--dx:-25px;--dy:-20px;--r:30deg" x="137" y="110" width="34" height="80" rx="2"/>
+                <rect class="b" style="--i:3;--dx:20px;--dy:-40px;--r:-20deg" x="189" y="90" width="34" height="100" rx="2"/>
+                <rect class="b" style="--i:4;--dx:-15px;--dy:-50px;--r:22deg" x="241" y="70" width="34" height="120" rx="2"/>
+                <rect class="b" style="--i:5;--dx:25px;--dy:-30px;--r:-28deg" x="293" y="45" width="34" height="145" rx="2"/>
+                <polyline class="fluxo" pathLength="1" points="50,150 102,130 154,110 206,90 258,70 310,45"/>
+                <circle class="no-fluxo" cx="50" cy="150" r="4"/><circle class="no-fluxo" cx="102" cy="130" r="4"/><circle class="no-fluxo" cx="154" cy="110" r="4"/>
+                <circle class="no-fluxo" cx="206" cy="90" r="4"/><circle class="no-fluxo" cx="258" cy="70" r="4"/><circle class="no-fluxo" cx="310" cy="45" r="4"/>
+              </svg>
+            </div>
+          </li>
+
+          <li class="passo">
+            <span class="no" aria-hidden="true">3</span>
+            <div class="passo-copy">
+              <h3>Operação e acompanhamento mensal</h3>
+              <p>Executo a rotina todo mês e entrego relatórios claros, com análise e explicação, para você acompanhar o lucro real e decidir com segurança.</p>
+            </div>
+            <div class="anim-card">
+              <svg class="anim" viewBox="0 0 360 220" role="img" aria-label="Resultados mês a mês com uma linha de tendência e o lucro real visível">
+                <line class="base" x1="20" y1="190" x2="340" y2="190"/>
+                <rect class="m" style="--i:0" x="33" y="140" width="34" height="50" rx="2"/>
+                <rect class="m" style="--i:1" x="85" y="120" width="34" height="70" rx="2"/>
+                <rect class="m" style="--i:2" x="137" y="125" width="34" height="65" rx="2"/>
+                <rect class="m" style="--i:3" x="189" y="95" width="34" height="95" rx="2"/>
+                <rect class="m" style="--i:4" x="241" y="75" width="34" height="115" rx="2"/>
+                <rect class="m" style="--i:5" x="293" y="50" width="34" height="140" rx="2"/>
+                <polyline class="tendencia" pathLength="1" points="50,140 102,120 154,125 206,95 258,75 310,50"/>
+                <text class="rotulo" x="50" y="208" text-anchor="middle">Jan</text>
+                <text class="rotulo" x="102" y="208" text-anchor="middle">Fev</text>
+                <text class="rotulo" x="154" y="208" text-anchor="middle">Mar</text>
+                <text class="rotulo" x="206" y="208" text-anchor="middle">Abr</text>
+                <text class="rotulo" x="258" y="208" text-anchor="middle">Mai</text>
+                <text class="rotulo" x="310" y="208" text-anchor="middle">Jun</text>
+                <g class="pilula"><rect x="30" y="4" width="160" height="28" rx="14"/><text x="110" y="23">Lucro real visível</text></g>
+              </svg>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section-block por-que-section" id="por-que-bpo">
+      <div class="por-que-inner">
+        <h2 class="por-que-title revelar">Por que um BPO financeiro estruturado?</h2>
+        <p class="por-que-intro revelar">Organizar o financeiro uma vez não basta. O que sustenta o resultado é ter estrutura e alguém que a opere todo mês.</p>
+
+        <ol class="argumentos">
+          <li class="revelar">
+            <h3>Você decide com números, não com impressão</h3>
+            <p>Com o financeiro estruturado, você sabe quanto cada especialidade e cada médico realmente deixa de lucro.</p>
+          </li>
+          <li class="revelar">
+            <h3>O dinheiro para de escapar</h3>
+            <p>Glosas acompanhadas, contas em dia e convênios conferidos reduzem as perdas que passam despercebidas.</p>
+          </li>
+          <li class="revelar">
+            <h3>Seu tempo volta para a clínica</h3>
+            <p>Você deixa de apagar incêndio no financeiro e dedica a agenda ao que só você pode fazer: atender.</p>
+          </li>
+          <li class="revelar">
+            <h3>A rotina não depende de uma pessoa só</h3>
+            <p>Férias, troca de equipe e crescimento não desorganizam o financeiro, porque ele tem processo, e não só alguém que "sabe como funciona".</p>
+          </li>
+        </ol>
+
+        <div class="comparativo revelar">
+          <h3 class="titulo-tabela">Três caminhos para cuidar do financeiro</h3>
+          <div class="tabela-wrap" tabindex="0" role="region" aria-label="Comparativo de formas de cuidar do financeiro">
+            <table class="tabela">
+              <caption class="por-que-sr-only">Comparação entre fazer o financeiro sozinho, contratar alguém e contratar um BPO financeiro estruturado</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Critério</th>
+                  <th scope="col">Fazer sozinho</th>
+                  <th scope="col">Contratar alguém</th>
+                  <th scope="col" class="destaque">BPO estruturado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Processos e controles desenhados</th>
+                  <td>Raramente</td>
+                  <td>Depende da pessoa</td>
+                  <td class="destaque">Sim, é a primeira etapa</td>
+                </tr>
+                <tr>
+                  <th scope="row">Análise e explicação dos números</th>
+                  <td>Falta tempo</td>
+                  <td>Nem sempre</td>
+                  <td class="destaque">Sim, todo mês</td>
+                </tr>
+                <tr>
+                  <th scope="row">Continuidade (férias, saída)</th>
+                  <td>Para tudo</td>
+                  <td>Interrompe</td>
+                  <td class="destaque">Mantida</td>
+                </tr>
+                <tr>
+                  <th scope="row">Presença no dia a dia</th>
+                  <td>Total, com o seu tempo</td>
+                  <td>Presencial, todos os dias</td>
+                  <td class="destaque">Remota, com rotina e prazos combinados</td>
+                </tr>
+                <tr>
+                  <th scope="row">Custo</th>
+                  <td>O seu tempo</td>
+                  <td>Salário e encargos</td>
+                  <td class="destaque">Valor mensal previsível</td>
+                </tr>
+                <tr>
+                  <th scope="row">Seu foco</th>
+                  <td>Dividido</td>
+                  <td>Parcial</td>
+                  <td class="destaque">No atendimento</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
-      </div>
-    </div>
-  </header>
 
-  <!-- CARROSSEL DE FERRAMENTAS -->
-  <section class="logos-carousel-section">
-    <div class="carousel-label">Sistemas, Softwares & Órgãos de Conformidade:</div>
-    <div class="logos-track">
-      <div class="logos-slide">
-        <span>SIMPLES NACIONAL</span>
-        <span class="dot">•</span>
-        <span>LUCRO PRESUMIDO</span>
-        <span class="dot">•</span>
-        <span>REFORMA TRIBUTÁRIA (IBS/CBS)</span>
-        <span class="dot">•</span>
-        <span>DOMÍNIO SISTEMAS</span>
-        <span class="dot">•</span>
-        <span>CONTA AZUL</span>
-        <span class="dot">•</span>
-        <span>RECEITA FEDERAL</span>
-        <span class="dot">•</span>
-        <span>DMED & CARNÊ-LEÃO</span>
-        <span class="dot">•</span>
-      </div>
-      <div class="logos-slide">
-        <span>SIMPLES NACIONAL</span>
-        <span class="dot">•</span>
-        <span>LUCRO PRESUMIDO</span>
-        <span class="dot">•</span>
-        <span>REFORMA TRIBUTÁRIA (IBS/CBS)</span>
-        <span class="dot">•</span>
-        <span>DOMÍNIO SISTEMAS</span>
-        <span class="dot">•</span>
-        <span>CONTA AZUL</span>
-        <span class="dot">•</span>
-        <span>RECEITA FEDERAL</span>
-        <span class="dot">•</span>
-        <span>DMED & CARNÊ-LEÃO</span>
-        <span class="dot">•</span>
-      </div>
-    </div>
-  </section>
-
-  <main class="main-content">
-
-    <!-- 1ª SEÇÃO: REFORMA TRIBUTÁRIA (PROMESSA PRINCIPAL) -->
-    <section class="tax-reform-section" id="reforma-tributaria">
-      <div class="section-divider">
-        <span>Adequação Regulatória • Reforma Tributária</span>
-      </div>
-
-      <div class="tax-reform-card">
-        <div class="tax-reform-header">
-          <span class="storytelling-tag"><i data-lucide="trending-up"></i> Planejamento Antecipado</span>
-          <h2>Por que a sua gestão tributária precisa mudar agora?</h2>
-          <p>Com a implantação do IBS e da CBS, médicos e clínicas que <strong>não ajustarem suas rotinas fiscais correm o risco de perder deduções valiosas</strong> e <strong>pagar alíquotas cheias desnecessariamente.</p>
-        </div>
-
-        <div class="tax-reform-grid">
-          <div class="reform-point">
-            <i data-lucide="percent" class="point-icon"></i>
-            <h3>Garantia do Desconto de 60%</h3>
-            <p>Adequação cadastral e operacional rigorosa para garantir o benefício da alíquota reduzida do IVA aplicável aos serviços de saúde.</p>
-          </div>
-
-          <div class="reform-point">
-            <i data-lucide="building-2" class="point-icon"></i>
-            <h3>Transição de Equiparação Hospitalar</h3>
-            <p>Revisão de contratos e estruturas societárias de clínicas ambulatoriais e cirúrgicas antes da virada do modelo tributário.</p>
-          </div>
-
-          <div class="reform-point">
-            <i data-lucide="pie-chart" class="point-icon"></i>
-            <h3>Blindagem do Fator R no Simples</h3>
-            <p>Acompanhamento preventivo da folha de pagamento e pro-labore para manter o médico na menor alíquota possível do Anexo III.</p>
-          </div>
-        </div>
-
-        <div style="margin-top: 32px; text-align: center;">
-          <a href="simulador.html" target="_blank" class="btn btn-primary btn-lg">
-            Simular Impacto na Minha Clínica <i data-lucide="calculator"></i>
-          </a>
+        <div class="fechamento revelar">
+          <a class="btn btn-yellow btn-cta-pulse" href="#contato">AGENDAR DIAGNÓSTICO GRATUITO AGORA</a>
         </div>
       </div>
     </section>
 
-    <!-- 2ª SEÇÃO: BENEFÍCIOS PARA CLÍNICAS E MÉDICOS PJ -->
-    <section class="qualification-section" id="beneficios" style="margin-bottom: 80px;">
-      <div class="section-divider">
-        <span>Impacto Prático • Benefícios da Adequação</span>
-      </div>
-
-      <div class="qualification-grid">
-        <!-- Benefícios para Clínicas -->
-        <div class="qualification-card">
-          <div class="qualification-header">
-            <span class="qualification-badge"><i data-lucide="building"></i> Clínicas & Consultórios</span>
-            <h3>Para Sócios e Gestores de Clínicas</h3>
-          </div>
-          <ul class="qualification-list">
-            <li><i data-lucide="check-circle-2" class="list-icon"></i> <span><strong>Proteção do Lucro Operacional:</strong> Evita o aumento repentino da carga tributária sobre faturamentos corporativos.</span></li>
-            <li><i data-lucide="check-circle-2" class="list-icon"></i> <span><strong>Aproveitamento de Créditos Fiscais:</strong> Organização do fluxo de compras e insumos para dedução no novo IVA.</span></li>
-            <li><i data-lucide="check-circle-2" class="list-icon"></i> <span><strong>Reestruturação Societária Preventiva:</strong> Planejamento prévio caso seja necessário migrar de regime (Simples vs Presumido).</span></li>
-            <li><i data-lucide="check-circle-2" class="list-icon"></i> <span><strong>Rigor com DMED e Receita Federal:</strong> Cruzamento prévio de dados para afastar riscos de malha fina ou auditorias.</span></li>
-          </ul>
+    <section id="sobre" class="section-block about-section">
+      <div class="container about-grid">
+        <div class="about-photo-wrapper">
+          <img src="img/perfil.jfif" alt="Hariadiny Mantovam" class="hero-image">
         </div>
-
-        <!-- Benefícios para Médicos PJ -->
-        <div class="qualification-card">
-          <div class="qualification-header">
-            <span class="qualification-badge"><i data-lucide="user-check"></i> Médicos PJ</span>
-            <h3>Para Médicos Atuantes como PJ</h3>
-          </div>
-          <ul class="qualification-list">
-            <li><i data-lucide="check-circle-2" class="list-icon"></i> <span><strong>Menor Imposto no Simples Nacional:</strong> Manutenção rigorosa no Anexo III através do cálculo otimizado do Fator R.</span></li>
-            <li><i data-lucide="check-circle-2" class="list-icon"></i> <span><strong>Distribuição de Lucros Isenta:</strong> Emissão correta de notas fiscais e escrituração que garantem lucros 100% isentos de IRPF.</span></li>
-            <li><i data-lucide="check-circle-2" class="list-icon"></i> <span><strong>Otimização de Pró-Labore:</strong> Equilíbrio exato entre recolhimento previdenciário (INSS) e distribuição de dividendos.</span></li>
-            <li><i data-lucide="check-circle-2" class="list-icon"></i> <span><strong>Tranquilidade no Plantão/Atendimento:</strong> Foco total na medicina enquanto a burocracia contábil fica protegida por especialistas.</span></li>
-          </ul>
+        <div>
+          <span class="badge-pill-yellow">Sobre</span>
+          <h2 class="page-title">Hariadiny Mantovam</h2>
+          <p>Sou a Hariadiny, bacharel em Contabilidade e pós-graduada em Auditoria e Perícia Contábil.<br><br> Há <span id="anos-atuacao">6</span> anos trabalho na área: passei mais de 3 anos em escritórios de contabilidade, fui analista júnior na Coamo e atuei com perícia contábil no Tribunal de Justiça do Paraná.
+          <br><br>Essa trajetória me ensinou a olhar os números com rigor: conferir, documentar e explicar cada valor. É esse cuidado que levo para clínicas e médicos, onde contas misturadas, glosas e repasses sem critério fazem o dinheiro desaparecer sem ninguém perceber.
+          <br><br>
+          Meu trabalho é deixar o financeiro da sua clínica organizado e claro, para você decidir com segurança e dedicar seu tempo aos pacientes.</p>
         </div>
+        <blockquote class="citacao">
+  <p>"Contas em ordem para você cuidar de quem importa."</p>
+</blockquote>
       </div>
     </section>
 
-    <!-- 3ª SEÇÃO: SERVIÇOS CONTÁBEIS -->
-    <section class="products-section" id="servicos">
-      <div class="section-divider">
-        <span>Soluções Especializadas</span>
+    <section id="faq" class="section-block container">
+      <div class="section-heading">
+        <span class="badge-pill-yellow">Perguntas frequentes</span>
+        <h2 class="page-title">Dúvidas comuns</h2>
       </div>
-
-      <div class="products-list">
-        <div class="product-item product-highlight">
-          <div class="product-meta">
-            <span class="product-tag"><i data-lucide="star"></i> Destaque Especial</span>
-            <h3 class="product-title">Simulação & Planejamento da Reforma Tributária</h3>
-            <p class="product-desc">Diagnóstico prévio comparativo com cálculo projetado para a transição do novo IVA (IBS/CBS) na sua clínica.</p>
-          </div>
-          <a href="simulador.html" target="_blank" class="btn btn-primary">
-            Acessar Simulador <i data-lucide="calculator"></i>
-          </a>
-        </div>
-
-        <div class="product-item">
-          <div class="product-meta">
-            <span class="product-tag">Gestão Mensal</span>
-            <h3 class="product-title">Assessoria Contábil & Fiscal para Médicos e Clínicas</h3>
-            <p class="product-desc">Abertura de empresa, apuração fiscal, notas fiscais médicas, controle do Fator R e pró-labore otimizado.</p>
-          </div>
-          <a href="https://wa.me/5544999709549?text=Ol%C3%A1%2C%20Hari!%20Gostaria%20de%20falar%20com%20um%20especialista%20sobre%20assessoria%20cont%C3%A1bil." target="_blank" class="btn btn-whatsapp">
-            Falar no WhatsApp <i data-lucide="message-square"></i>
-          </a>
-        </div>
-
-        <div class="product-item">
-          <div class="product-meta">
-            <span class="product-tag">Redução Legal de Impostos</span>
-            <h3 class="product-title">Análise de Equiparação Hospitalar</h3>
-            <p class="product-desc">Estudo de viabilidade técnica para aplicar a alíquota reduzida de IRPJ e CSLL em clínicas médicas.</p>
-          </div>
-          <a href="https://wa.me/5544999709549?text=Ol%C3%A1%2C%20Hari!%20Gostaria%20de%20agendar%20uma%20an%C3%A1lise%20de%20Equipara%C3%A7%C3%A3o%20Hospitalar." target="_blank" class="btn btn-whatsapp">
-            Agendar no WhatsApp <i data-lucide="message-square"></i>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4ª SEÇÃO: PARA QUEM É / NÃO É -->
-    <section class="qualification-section" id="para-quem" style="margin-top: 60px;">
-      <div class="section-divider">
-        <span>Alinhamento & Perfil de Atendimento</span>
-      </div>
-
-      <div class="qualification-grid">
-        <div class="qualification-card is-for">
-          <div class="qualification-header">
-            <span class="qualification-badge"><i data-lucide="check"></i> Ideal Para</span>
-            <h3>Sua Prática Médica</h3>
-          </div>
-          <ul class="qualification-list">
-            <li><i data-lucide="check-circle-2" class="list-icon"></i> <span>Médicos PJ, sócios de clínicas ou consultórios que buscam inteligência fiscal.</span></li>
-            <li><i data-lucide="check-circle-2" class="list-icon"></i> <span>Profissionais que desejam simular e se preparar para os impactos da Reforma Tributária.</span></li>
-            <li><i data-lucide="check-circle-2" class="list-icon"></i> <span>Quem busca pagar o menor imposto dentro da lei (Simples, Presumido ou Equiparação).</span></li>
-            <li><i data-lucide="check-circle-2" class="list-icon"></i> <span>Deseja segurança em obrigações como DMED, Carnê-Leão e Isenção de Lucros Distribuição.</span></li>
-          </ul>
-        </div>
-
-        <div class="qualification-card is-not">
-          <div class="qualification-header">
-            <span class="qualification-badge"><i data-lucide="x"></i> Fora de Escopo</span>
-            <h3>Não é Para Você Se</h3>
-          </div>
-          <ul class="qualification-list">
-            <li><i data-lucide="x-circle" class="list-icon"></i> <span>Busca contabilidade automatizada de "baixo custo" sem atendimento consultivo.</span></li>
-            <li><i data-lucide="x-circle" class="list-icon"></i> <span>Procura soluções informais fora das normas vigentes do CFM e da Receita Federal.</span></li>
-            <li><i data-lucide="x-circle" class="list-icon"></i> <span>Não prioriza o planejamento preventivo e o controle financeiro do consultório.</span></li>
-          </ul>
-        </div>
+      <div class="faq-list">
+                <article class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">Já tenho contador. Preciso de um BPO financeiro?<i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>Sim, porque são funções diferentes e complementares. O contador cuida da parte contábil e fiscal, como impostos, obrigações e balanços. Eu cuido da estrutura e da rotina financeira do dia a dia, e entrego ao seu contador as informações organizadas, o que costuma facilitar o trabalho dele.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">Quanto custa o serviço?<i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>O valor depende do tamanho da operação, como volume de movimentações, número de convênios e de profissionais. No diagnóstico gratuito eu entendo a sua clínica e envio uma proposta.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">Preciso trocar o sistema ou a planilha que já uso?<i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>Não necessariamente. Eu me adapto à ferramenta que a clínica já usa e, se fizer sentido, sugiro melhorias depois.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">Você movimenta o dinheiro da clínica ou tem acesso à minha conta bancária?<i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>Eu preparo os pagamentos e a rotina, mas a aprovação e a liberação final ficam com você ou com a pessoa que você indicar. Você mantém o controle das senhas e das autorizações.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">Como funciona o repasse entre médicos e sócios?<i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>Definimos juntos as regras de divisão, que podem ser por produção, percentual, valor fixo ou outro modelo. A partir daí, eu calculo e documento tudo todo mês, com um relatório para cada profissional.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">Quais relatórios eu recebo e com que frequência?<i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>Todo mês você recebe relatórios gerenciais, como fluxo de caixa e DRE por especialidade ou por médico, junto com uma conversa em linguagem simples para explicar os números e apontar onde agir.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">Em quanto tempo o financeiro fica estruturado?<i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>Depende do ponto de partida da clínica. No diagnóstico gratuito eu avalio o cenário e informo um prazo realista para a estruturação e para o início da rotina mensal.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">Meus dados financeiros ficam seguros?<i data-lucide="chevron-down"></i></button>
+          <div class="faq-answer"><p>Os dados são tratados com confidencialidade, prevista em contrato e de acordo com a LGPD. Trabalho apenas com as informações financeiras necessárias e com acesso restrito.</p></div>
+        </article>
       </div>
     </section>
 
-    <!-- 5ª SEÇÃO: TRAJETÓRIA / PERÍCIA CONTÁBIL (AGORA NO FINAL) -->
-    <section class="storytelling-section" id="jornada" style="margin-top: 60px;">
-      <div class="section-divider">
-        <span>A Trajetória & Perfil Técnico</span>
-      </div>
-
-      <div class="storytelling-card">
-        <div class="storytelling-image-frame">
-          <img src="img/hm2.jpeg" alt="Hari Mantovam" class="storytelling-img" />
+    <section id="contato" class="section-block lead-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="badge-pill-yellow">Próximo passo</span>
+          <h2 class="page-title">Vamos organizar o financeiro da sua clínica?</h2>
+          <a href="https://wa.me/5544999709549" target="_blank" rel="noopener noreferrer" class="btn btn-navy">Falar no WhatsApp <i data-lucide="message-circle"></i></a>
         </div>
-
-        <div class="storytelling-content">
-          <div class="storytelling-header">
-            <span class="storytelling-tag"><i data-lucide="award"></i> Perícia, Conformidade & Rigor</span>
-            <h2 class="storytelling-title">Minha Competência</h2>
-          </div>
-
-          <div class="storytelling-body">
-            <p>
-              Graduada em <strong>Contabilidade pela UNESPAR</strong> e pós-graduada em <strong>Auditoria e Perícia Contábil</strong>, dedico minha atuação a proteger o patrimônio e otimizar a carga tributária de médicos e clínicas.
-            </p>
-            
-            <p>
-              Atuei por <strong>2 anos como Perita Judicial no Tribunal de Justiça do Estado do Paraná (TJPR)</strong>, experiência que consolidou minha capacidade analítica para auditoria fiscal e prevenção de passivos. Na esfera corporativa, atuei na <strong>Coamo</strong> — uma das maiores empresas do país —, vivenciando processos financeiros de alta complexidade.
-            </p>
-
-            <blockquote class="storytelling-quote">
-              "A união entre a exatidão da perícia e a inteligência tributária para garantir a tranquilidade e a lucratividade da sua prática médica."
-            </blockquote>
-          </div>
+        <div class="lead-card">
+          <h3>Agende seu diagnóstico gratuito</h3>
+          <p>Conte um pouco sobre a clínica. Essas informações ajudam a direcionar nossa primeira conversa.</p>
+          <form id="lead-form">
+            <div class="lead-form-grid">
+              <div class="form-field">
+                <label for="lead-name">Nome</label>
+                <input id="lead-name" name="nome" type="text" autocomplete="name" required>
+              </div>
+              <div class="form-field">
+                <label for="lead-clinic">Clínica</label>
+                <input id="lead-clinic" name="clinica" type="text" autocomplete="organization" required>
+              </div>
+              <div class="form-field">
+                <label for="lead-phone">WhatsApp</label>
+                <input id="lead-phone" name="whatsapp" type="tel" autocomplete="tel" placeholder="(DDD) 00000-0000" required>
+              </div>
+              <div class="form-field">
+                <label for="lead-specialty">Especialidade principal</label>
+                <input id="lead-specialty" name="especialidade" type="text" placeholder="Ex.: dermatologia, odontologia" required>
+              </div>
+              <div class="form-field">
+                <label for="lead-team">Quantos médicos e sócios participam dos repasses?</label>
+                <select id="lead-team" name="profissionais">
+                  <option value="">Selecione</option>
+                  <option>1</option>
+                  <option>2 a 3</option>
+                  <option>4 a 6</option>
+                  <option>7 ou mais</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="lead-revenue">Faturamento médio mensal</label>
+                <select id="lead-revenue" name="faturamento">
+                  <option value="">Prefiro conversar</option>
+                  <option>Até R$ 50 mil</option>
+                  <option>R$ 50 mil a R$ 150 mil</option>
+                  <option>R$ 150 mil a R$ 300 mil</option>
+                  <option>Acima de R$ 300 mil</option>
+                </select>
+              </div>
+              <fieldset class="form-field form-field-wide">
+                <legend>O que mais precisa de atenção hoje?</legend>
+                <div class="checkbox-grid">
+                  <label><input type="checkbox" name="prioridades" value="Fluxo de caixa e contas"> Fluxo de caixa e contas</label>
+                  <label><input type="checkbox" name="prioridades" value="Convênios e glosas"> Convênios e glosas</label>
+                  <label><input type="checkbox" name="prioridades" value="Repasse de honorários"> Repasse de honorários</label>
+                  <label><input type="checkbox" name="prioridades" value="Lucro por especialidade ou médico"> Lucro por especialidade ou médico</label>
+                  <label><input type="checkbox" name="prioridades" value="Precificação"> Precificação</label>
+                  <label><input type="checkbox" name="prioridades" value="Ainda não sei"> Ainda não sei</label>
+                </div>
+              </fieldset>
+              <div class="form-field form-field-wide">
+                <label for="lead-context">Como o financeiro é organizado atualmente? <span>(opcional)</span></label>
+                <textarea id="lead-context" name="contexto" rows="3" placeholder="Conte brevemente como controlam as contas, recebimentos ou repasses."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-yellow form-submit">Enviar e iniciar o diagnóstico <i data-lucide="arrow-right"></i></button>
+              <p class="form-privacy-note">Não envie dados de pacientes, prontuários ou informações clínicas identificáveis.</p>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            <a id="whatsapp-fallback" class="form-fallback" target="_blank" rel="noopener noreferrer" hidden>Se o WhatsApp não abrir, clique aqui para enviar suas respostas.</a>
+          </form>
         </div>
       </div>
     </section>
-
   </main>
 
-  <footer class="footer" id="contato">
-    <div class="footer-container">
-      <span class="footer-brand">HARI MANTOVAM</span>
-      <p>Contabilidade Médica Estratégica • Soluções em Gestão & Inteligência Fiscal</p>
-      <p style="margin-top: 8px; font-size: 0.72rem; color: #666;">© <span id="year"></span> • Todos os direitos reservados.</p>
+  <footer class="footer-site">
+    <div class="container footer-content">
+      <div class="footer-col">
+        <a href="#inicio" class="nav-logo">
+          <img class="brand-mark" src="img/icon.png" alt="" width="56" height="56">
+        </a>
+        <p>Gestão financeira e BPO financeiro para clínicas e consultórios.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#faq">Dúvidas frequentes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Próximo passo</h4>
+        <p>Vamos organizar o financeiro da sua clínica?</p>
+        <a href="#contato">Agendar diagnóstico gratuito</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> HM Gestão. Todos os direitos reservados.</p>
     </div>
   </footer>
+
+  <div class="service-chat">
+    <button class="service-chat-toggle" id="isis-chat-toggle" type="button" aria-controls="isis-chat-panel" aria-expanded="false">
+      <i data-lucide="message-circle"></i>
+      <span>Tire suas dúvidas</span>
+    </button>
+    <section class="service-chat-panel" id="isis-chat-panel" role="dialog" aria-labelledby="isis-chat-title" aria-describedby="isis-chat-description" hidden>
+      <header class="service-chat-header">
+        <div>
+          <strong id="isis-chat-title">Isís</strong>
+          <span id="isis-chat-description">Assistente virtual da HM Gestão</span>
+        </div>
+        <button class="service-chat-close" id="isis-chat-close" type="button" aria-label="Fechar conversa">
+          <i data-lucide="x"></i>
+        </button>
+      </header>
+      <div class="service-chat-messages" id="isis-chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+        <div class="service-chat-message assistant">Olá! Sou a Isís. Posso responder dúvidas sobre os serviços e como funciona o BPO financeiro. Escolha um tema ou escreva sua pergunta.</div>
+        <div class="service-chat-suggestions" aria-label="Perguntas sugeridas">
+          <button type="button" data-question="Como funciona o BPO financeiro?">Como funciona?</button>
+          <button type="button" data-question="Quais serviços estão incluídos?">O que está incluído?</button>
+          <button type="button" data-question="Quanto custa o serviço?">Quanto custa?</button>
+        </div>
+      </div>
+      <form class="service-chat-form" id="isis-chat-form">
+        <label class="sr-only" for="isis-chat-input">Pergunte à Isís</label>
+        <input id="isis-chat-input" name="pergunta" type="text" maxlength="300" placeholder="Digite sua pergunta..." autocomplete="off" required>
+        <button type="submit" aria-label="Enviar pergunta">
+          <i data-lucide="send"></i>
+        </button>
+      </form>
+    </section>
+  </div>
 
   <script src="script.js"></script>
 </body>
